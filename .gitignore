@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Custom agent logs/files
+agent.md
+*/agent.md
+
+# Keystore files and Secrets
+*.jks
+*.keystore
+secrets.xml
+*.pem
+*.pk8
+*.p12
+key.properties
+
+# Env files
+.env
+.env.*
